@@ -29,6 +29,6 @@ As long as you are on an Ubuntu 12.04+ system, migrating from [netmute/meteor.sh
 1. Deploy the application using Meteor-UP.
         mup deploy
 
-Your app should now be running. I encountered the MongoDB needing repair once, but I'll leave that explanation to [the documentation](http://docs.mongodb.org/manual/tutorial/recover-data-following-unexpected-shutdown/). **Just make sure you run --repair as the `mongodb` user if you need to, or chown -R the files in the MongoDB directory (I think it's `/var/lib/mongodb`) back to that user after repairing them!**
+1. Your app should now be running. I encountered the MongoDB needing repair once, but I'll leave that explanation to [the documentation](http://docs.mongodb.org/manual/tutorial/recover-data-following-unexpected-shutdown/). **Just make sure you run --repair as the `mongodb` user if you need to, or chown -R the files in the MongoDB directory (I think it's `/var/lib/mongodb`) back to that user after repairing them!**
 
 1. You've now migrated to Meteor-UP, and your settings and environment variables have become much easier to manage. You can even commit them into a private repository since the Meteor-UP directory lives outside of your application! Happy deploying!
