@@ -12,13 +12,15 @@ Now in the `mup.json` file, include the relevant SSH creds:
 
     {
       //server authentication info
-      "servers": [{
-        "host": "myapp.com",
-        // "username": "root",
-        // "password": "password"
-        // or pem file (ssh based authentication)
-        "pem": "~/.ssh/id_rsa"
-      }],
+      "servers": [
+        {
+          "host": "myapp.com",
+          // "username": "root",
+          // "password": "password"
+          // or pem file (ssh based authentication)
+          "pem": "~/.ssh/id_rsa"
+        }
+      ],
     ...
     }
 
