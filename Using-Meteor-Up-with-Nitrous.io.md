@@ -17,9 +17,9 @@ Now in the `mup.json` file, include the relevant SSH creds:
           "host": "myapp.com",
           // "username": "root",
           // "password": "password"
-          // or pem file (ssh based authentication)
+          // pem file (ssh based authentication):
           "pem": "~/.ssh/id_rsa"
-          // For Nitrous, use ports 1024 - 9999
+          // For Nitrous, use ports 1024 - 9999:
           "sshOptions": { "Port" : 1024 }
         }
       ],
