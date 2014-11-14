@@ -54,6 +54,7 @@ mup deploy
 
 Here are some ideas
 * http://syshero.org/post/68729802960/nginx-dynamically-configured-mass-virtual-hosting
+* http://openresty.org/#DynamicRoutingBasedOnRedis
 
 ## (RFC) Configuration for Dynamic NginX vhosts
 
