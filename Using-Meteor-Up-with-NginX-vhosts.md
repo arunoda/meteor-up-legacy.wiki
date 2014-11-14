@@ -1,4 +1,4 @@
-# Setup of NginX vhost for Meteor Up
+# Setup of NginX vhost for Meteor
 And using Meteor Up to deploy your app.
 
 ## Setup NginX vhost
