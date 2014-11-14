@@ -54,3 +54,29 @@ mup deploy
 
 Here are some ideas
 * http://syshero.org/post/68729802960/nginx-dynamically-configured-mass-virtual-hosting
+
+## (RFC) Configuration for Dynamic NginX vhosts
+
+What's missing is a way to map domain names with application port bindings... in the following example.
+
+```
+/etc/nginx/sites-enabled/dynamic.conf
+```
+```nginx
+server {
+  listen                *:80;
+
+  server_name           ~^(www\.)?(?<domain>.+)$;
+
+  access_log            /var/log/nginx/app.dev.access.log;
+  error_log             /var/log/nginx/app.dev.error.log;
+
+  location / {
+    proxy_pass http://127.0.0.1:XXXXX;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection 'upgrade';
+    proxy_set_header X-Forwarded-For $remote_addr;
+  }
+}
+```
