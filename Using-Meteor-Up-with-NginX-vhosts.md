@@ -1,9 +1,9 @@
 # Setup of NginX vhost for Meteor
 Using Meteor Up to deploy your app.
 
-> - So why do we want to use NginX?
+> - **So why do we want to use NginX?**
 > - Well, just because vhosts is difficult or Idk impossible with just plain node.js if you want to run multiple apps on the same server using the same port, say port 80.
-> - But how does it this work?
+> - **But how does it this work?**
 > - What we're doing with NginX is that we're setting up a proxy to the node.js app that is running somewhere else on the server on some port. NginX is the first to receive all calls to the server and from there decides where to direct the traffic. One can also use this method to improve the way we deliver static content for our meteor app, but for that we need some more configuration... I'll leave that to later. For now this is the best way to host multiple apps on the same server.
 > - I should also mention that this is also possible to do using Apache, but you will not get your websockets working using Apache as they don't have a good way to proxy them. So use NginX for now. :)
 
