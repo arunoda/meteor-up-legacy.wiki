@@ -52,3 +52,6 @@ mup deploy
 
 ## Dynamic vhost? is it possible?
 - Anyone? I'd love this feature!
+
+Here are some ideas
+* http://syshero.org/post/68729802960/nginx-dynamically-configured-mass-virtual-hosting
