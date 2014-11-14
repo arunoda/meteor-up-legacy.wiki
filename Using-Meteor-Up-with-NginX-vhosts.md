@@ -1,5 +1,5 @@
 # Setup of NginX vhost for Meteor
-And using Meteor Up to deploy your app.
+Using Meteor Up to deploy your app.
 
 ## Setup NginX vhost
 ``` /etc/nginx/sites-enabled/mycustomappname.com.conf ```
