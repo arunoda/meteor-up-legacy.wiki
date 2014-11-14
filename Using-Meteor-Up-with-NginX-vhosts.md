@@ -8,8 +8,10 @@ Using Meteor Up to deploy your app.
 > - I should also mention that this is also possible to do using Apache, but you will not get your websockets working using Apache as they don't have a good way to proxy them. So use NginX for now. :)
 
 ## Configuration for an NginX vhost
-``` /etc/nginx/sites-enabled/mycustomappname.com.conf ```
 ```
+/etc/nginx/sites-enabled/mycustomappname.com.conf 
+```
+```nginx
 server {
   listen                *:80;
 
