@@ -44,7 +44,7 @@ Then eventually, mup will downgraded your app into a non privileged user (meteor
 If you want to start your app with a non privileged user by default use UPSTART_UID env variable
 
 > Note1: meteoruser user is already created by mup <br>
-> Note2: You can't use UPSTART_UID if you are binding to a port less than 1000
+> Note2: You can't use UPSTART_UID if you are binding to a port lower than 1000
 
 see more [discussion](https://github.com/arunoda/meteor-up/issues/173) on this topic.
 
