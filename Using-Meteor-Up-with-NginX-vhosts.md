@@ -39,6 +39,12 @@ server {
 },
 ```
 
+> If you don't provide UPSTART_UID it will try to start your app with root permission.
+> Then eventually, it will downgraded into a non privileged user (meteoruser)
+> If you want to start your app with a non privileged user by default use UPSTART_UID env variable
+> Note1: meteoruser user is already created by mup
+> Note2: You can't use UPSTART_UID if you are binding to port less than 1000
+> see more [discussion](https://github.com/arunoda/meteor-up/issues/173) on this topic.
 ## Setup Node.js, MongoDB, upstart etc for your app
 ```js
 mup setup
