@@ -39,12 +39,12 @@ server {
 },
 ```
 
-If you don't provide UPSTART_UID it will try to start your app with root permission.<br>
-Then eventually, it will downgraded into a non privileged user (meteoruser) <br>
+If you don't provide UPSTART_UID mup will try to start your app with root permission.<br>
+Then eventually, mup will downgraded your app into a non privileged user (meteoruser) <br>
 If you want to start your app with a non privileged user by default use UPSTART_UID env variable
 
 > Note1: meteoruser user is already created by mup <br>
-> Note2: You can't use UPSTART_UID if you are binding to port less than 1000
+> Note2: You can't use UPSTART_UID if you are binding to a port less than 1000
 
 see more [discussion](https://github.com/arunoda/meteor-up/issues/173) on this topic.
 
