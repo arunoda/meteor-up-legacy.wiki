@@ -67,7 +67,7 @@ Here are some ideas
 
 ## (RFC) Configuration for Dynamic NginX vhosts
 
-What's missing is a way to map domain names with application port bindings... in the following example. ... I guess this could be mapped in Redis. But we need a way to add all mappings to Redis during setup in this case.
+What's missing is a way to map domain names with application port bindings... in the following example. ... I guess this could be mapped in Redis. But we need a way to add all mappings to Redis during setup in this case. - Like [consul-template](https://github.com/hashicorp/consul-template#haproxy)?
 
 ```
 /etc/nginx/sites-enabled/dynamic.conf
