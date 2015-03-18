@@ -1,3 +1,3 @@
-If you are planning to access files from a directory outside of 'app', set the owner to 'meteoruser'. [Meteor-CollectionFS](https://github.com/CollectionFS/Meteor-CollectionFS) + [Meteor-cfs-filesystem](https://github.com/CollectionFS/Meteor-cfs-filesystem) is a popular file management solution for Meteor, and by default creates a directory 'cfs' next to 'app'.
+If you are planning to access files from a directory outside of 'app', set the owner to 'meteoruser'. [Meteor-CollectionFS](https://github.com/CollectionFS/Meteor-CollectionFS) + [Meteor-cfs-filesystem](https://github.com/CollectionFS/Meteor-CollectionFS/tree/master/packages/filesystem) is a popular file management solution for Meteor, and by default creates a directory 'cfs' next to 'app'.
 
     sudo chown -R meteoruser /opt/<appName>/<otherDir>
