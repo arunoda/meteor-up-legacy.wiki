@@ -9,7 +9,7 @@ Using Meteor Up to deploy your app.
 
 ## Configuration for an NginX vhost
 ```
-/etc/nginx/sites-enabled/mycustomappname.com.conf 
+/etc/nginx/sites-available/mycustomappname.com.conf
 ```
 ```nginx
 server {
@@ -28,6 +28,10 @@ server {
     proxy_set_header X-Forwarded-For $remote_addr;
   }
 }
+```
+Enable your site by adding a symbolic link to your configuration in sites-enabled.
+```
+ln -s /etc/nginx/sites-available/mycustomappname.com.conf /etc/nginx/sites-enabled/mycustomappname.com.conf
 ```
 
 ## mup.json environment settings
