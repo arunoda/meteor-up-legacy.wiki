@@ -19,13 +19,13 @@ I went through using LetsEncrypt with my meteor-up installation. Here are the st
  - you want to backup this tar file for safe-keeping
  - combine your cert chain with your private key `cat fullchain.pem privkey.pem > ssl.pm`
  - copy ssl.pm to your mup folder `cp ssl.pm YOUR_PROJECT/.prod/ssl.pm`
-
+ - add this line to your mup.json
 ```json
     "ssl": {
         "pem": "./ssl.pem"
     },
 ```
--  add this line to your mup.json
+
 - leave unprotected connections behind - from your app directory `meteor add force-ssl`
 - From your mup folder `run mup deploy`
 - add to your .gitignore file YOUR_MUP_DIR/ssl.pem
