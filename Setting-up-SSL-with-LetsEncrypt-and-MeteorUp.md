@@ -18,7 +18,7 @@ I went through using LetsEncrypt with my meteor-up installation. Here are the st
  - copy the tar file back to your own box `scp root@xx.xx.xx.xx:/etc/letsencrypt_2015_12_4.tar ~/letsencrypt_2015_12_4.tar`
  - you want to backup this tar file for safe-keeping
  - combine your cert chain with your private key `cat fullchain.pem privkey.pem > ssl.pm`
- - copy ssl.pm to your mup folder `cp ssl.pm YOUR_PROJECT/.prod/ssl.pem`
+ - copy ssl.pm to your mup folder `cp ssl.pm YOUR_PROJECT/.prod/ssl.pm`
  - add this line to your mup.json
 ```json
     "ssl": {
